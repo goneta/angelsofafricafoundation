@@ -1,0 +1,129 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Nos Actions",
+    "blog": "Blog",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "dashboard": "Tableau de bord",
+    "admin": "Administration",
+    "logout": "Déconnexion",
+    "messages": "Messages",
+    "notifications": "Notifications"
+  },
+  "hero": {
+    "title": "Ensemble, changeons la vie des enfants",
+    "subtitle": "ONG KIDS aide les enfants défavorisés à accéder à l'éducation, à la santé et à un avenir meilleur",
+    "cta": "Faire un don",
+    "cta2": "En savoir plus"
+  },
+  "impact": {
+    "children": "Enfants aidés",
+    "families": "Familles soutenues",
+    "schools": "Écoles partenaires",
+    "years": "Années d'action"
+  },
+  "actions": {
+    "title": "Nos Actions",
+    "subtitle": "Quatre domaines d'intervention pour un impact durable",
+    "education": {
+      "title": "Soutien scolaire",
+      "description": "Cours de rattrapage, fournitures scolaires et bourses d'études pour les enfants défavorisés."
+    },
+    "health": {
+      "title": "Santé & Nutrition",
+      "description": "Accès aux soins médicaux, vaccinations et programmes alimentaires pour les enfants."
+    },
+    "family": {
+      "title": "Soutien familial",
+      "description": "Accompagnement des familles en difficulté pour offrir un environnement stable aux enfants."
+    },
+    "emergency": {
+      "title": "Aide d'urgence",
+      "description": "Intervention rapide pour les enfants en situation de crise ou de détresse extrême."
+    }
+  },
+  "donate": {
+    "title": "Comment aider",
+    "subtitle": "Deux façons de contribuer à notre mission",
+    "financial": {
+      "title": "Don financier",
+      "description": "Faites un don en argent via votre méthode de paiement préférée."
+    },
+    "inkind": {
+      "title": "Don en nature",
+      "description": "Donnez des vêtements, fournitures scolaires, jouets, nourriture ou autres articles."
+    }
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Créer un compte",
+    "email": "Adresse email",
+    "password": "Mot de passe",
+    "name": "Nom complet",
+    "confirmPassword": "Confirmer le mot de passe",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "loginSuccess": "Connexion réussie",
+    "registerSuccess": "Compte créé avec succès",
+    "errors": {
+      "invalidCredentials": "Email ou mot de passe incorrect",
+      "emailExists": "Cet email est déjà utilisé",
+      "passwordMismatch": "Les mots de passe ne correspondent pas"
+    }
+  },
+  "dashboard": {
+    "title": "Mon Tableau de Bord",
+    "newDonation": "Nouveau don",
+    "myDonations": "Mes dons",
+    "donationType": "Type de don",
+    "financial": "Don financier",
+    "inkind": "Don en nature"
+  },
+  "admin": {
+    "title": "Panneau d'Administration",
+    "donors": "Donateurs",
+    "allDonations": "Toutes les donations",
+    "blogManagement": "Gestion du blog",
+    "validate": "Valider",
+    "reject": "Rejeter",
+    "tier": {
+      "gold": "Or",
+      "silver": "Argent",
+      "bronze": "Bronze"
+    }
+  },
+  "blog": {
+    "title": "Blog & Actualités",
+    "subtitle": "Actualités, événements et histoires de l'ONG KIDS",
+    "readMore": "Lire la suite",
+    "noPost": "Aucun article disponible",
+    "archive": "Archives"
+  },
+  "messages": {
+    "title": "Messages",
+    "send": "Envoyer",
+    "reply": "Répondre",
+    "placeholder": "Écrivez votre message...",
+    "noMessages": "Aucun message"
+  },
+  "chatbot": {
+    "title": "Assistant ONG KIDS",
+    "placeholder": "Posez votre question...",
+    "greeting": "Bonjour ! Je suis l'assistant ONG KIDS. Comment puis-je vous aider aujourd'hui ?",
+    "send": "Envoyer"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "success": "Succès",
+    "error": "Erreur",
+    "darkMode": "Mode sombre",
+    "lightMode": "Mode clair",
+    "language": "Langue",
+    "noData": "Aucune donnée disponible"
+  }
+}

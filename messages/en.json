@@ -1,0 +1,129 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Our Actions",
+    "blog": "Blog",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "logout": "Logout",
+    "messages": "Messages",
+    "notifications": "Notifications"
+  },
+  "hero": {
+    "title": "Together, let's change children's lives",
+    "subtitle": "ONG KIDS helps underprivileged children access education, healthcare and a better future",
+    "cta": "Make a Donation",
+    "cta2": "Learn More"
+  },
+  "impact": {
+    "children": "Children Helped",
+    "families": "Families Supported",
+    "schools": "Partner Schools",
+    "years": "Years of Action"
+  },
+  "actions": {
+    "title": "Our Actions",
+    "subtitle": "Four areas of intervention for lasting impact",
+    "education": {
+      "title": "Educational Support",
+      "description": "Tutoring, school supplies and scholarships for underprivileged children."
+    },
+    "health": {
+      "title": "Health & Nutrition",
+      "description": "Access to medical care, vaccinations and food programs for children."
+    },
+    "family": {
+      "title": "Family Support",
+      "description": "Support for families in difficulty to provide a stable environment for children."
+    },
+    "emergency": {
+      "title": "Emergency Aid",
+      "description": "Rapid intervention for children in crisis or extreme distress situations."
+    }
+  },
+  "donate": {
+    "title": "How to Help",
+    "subtitle": "Two ways to contribute to our mission",
+    "financial": {
+      "title": "Financial Donation",
+      "description": "Make a monetary donation using your preferred payment method."
+    },
+    "inkind": {
+      "title": "In-Kind Donation",
+      "description": "Donate clothing, school supplies, toys, food or other items."
+    }
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Create Account",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Full name",
+    "confirmPassword": "Confirm password",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Account created successfully",
+    "errors": {
+      "invalidCredentials": "Invalid email or password",
+      "emailExists": "This email is already in use",
+      "passwordMismatch": "Passwords do not match"
+    }
+  },
+  "dashboard": {
+    "title": "My Dashboard",
+    "newDonation": "New Donation",
+    "myDonations": "My Donations",
+    "donationType": "Donation Type",
+    "financial": "Financial Donation",
+    "inkind": "In-Kind Donation"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "donors": "Donors",
+    "allDonations": "All Donations",
+    "blogManagement": "Blog Management",
+    "validate": "Validate",
+    "reject": "Reject",
+    "tier": {
+      "gold": "Gold",
+      "silver": "Silver",
+      "bronze": "Bronze"
+    }
+  },
+  "blog": {
+    "title": "Blog & News",
+    "subtitle": "News, events and stories from ONG KIDS",
+    "readMore": "Read more",
+    "noPost": "No articles available",
+    "archive": "Archives"
+  },
+  "messages": {
+    "title": "Messages",
+    "send": "Send",
+    "reply": "Reply",
+    "placeholder": "Write your message...",
+    "noMessages": "No messages"
+  },
+  "chatbot": {
+    "title": "ONG KIDS Assistant",
+    "placeholder": "Ask your question...",
+    "greeting": "Hello! I'm the ONG KIDS assistant. How can I help you today?",
+    "send": "Send"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "success": "Success",
+    "error": "Error",
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "language": "Language",
+    "noData": "No data available"
+  }
+}
